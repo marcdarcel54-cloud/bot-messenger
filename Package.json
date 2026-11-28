@@ -1,0 +1,11 @@
+{
+  "name": "bot-messenger",
+  "version": "1.0.0",
+  "main": "Index.js",
+  "scripts": {
+    "start": "node Index.js"
+  },
+  "dependencies": {
+    "facebook-chat-api": "^1.9.0"
+  }
+}
